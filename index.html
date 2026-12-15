@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>柚子汤屋 · 小水獭的温泉日记</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/three.min.js"></script>
+<script defer src="garden.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<main id="game">
+ <canvas id="scene" aria-label="温泉小院，点地面移动，点摊位取物，点客人送达"></canvas>
+ <div id="labels"></div>
+ <header>
+  <div class="badge" id="wallet"><i data-art="coin"></i><b id="coins">0</b></div>
+  <button class="badge" id="album" aria-label="常客手帐"><i data-art="book"></i><b id="total"></b></button>
+  <button class="badge" id="location"><span id="place">枫叶汤</span><span class="down"></span></button>
+  <div id="tools">
+   <button class="badge" id="map" aria-label="汤屋地图"><i data-art="map"></i></button>
+   <button class="badge" id="sound" aria-label="关闭音效"><i data-art="sound"></i></button>
+  </div>
+ </header>
+ <div id="baking" hidden><span></span></div>
+ <div id="pad"><em></em></div>
+ <div id="hint" role="status"></div>
+ <dialog id="areas" aria-labelledby="title">
+  <button class="badge" id="close" aria-label="关闭地图">×</button>
+  <h1 id="title">柚子汤屋</h1>
+  <p id="count"></p>
+  <div id="choices"></div>
+  <button id="hour"></button>
+  <p class="how">点击或拖动移动 · 也可以用方向键或 WASD<br>到摊位取物，再交给想要它的小动物</p>
+ </dialog>
+ <dialog id="journal" aria-labelledby="journal-title">
+  <button class="badge" id="putBack" aria-label="合上手帐">×</button>
+  <h1 id="journal-title">常客手帐</h1>
+  <p id="progress"></p>
+  <div id="stamps"></div>
+  <p id="memory" class="how"></p>
+ </dialog>
+</main>
+</body>
+</html>
